@@ -20,7 +20,7 @@ Please don't report Nova Display bugs to the original project; use
 [this fork's issues](https://github.com/ArtelTroyard/nova-display/issues).
 
 ## License
-LGPL-3.0, the same as the original.
+[LGPL-3.0](https://www.gnu.org/licenses/lgpl-3.0.en.html#license-text), the same as the original.
 
 The screen images in this wiki are composed from the mod's own UI sprites (panel, icons, red button)
 and the labels the code uses. They are not in-game screenshots; those will replace them once
