@@ -29,7 +29,8 @@ does and adds:
 | [[Using Displays]] | Building a display, the menu, the queue, loop, power, audio range, Sync Groups |
 | [[Server Admins]] | The Admin screen, access levels, configuration, Paper / Folia notes |
 | [[Commands and Permissions]] | Every `/display` command and the permission node behind it |
-| [[Troubleshooting]] | Frozen or stuttering video, missing menus, what to send in a bug report |
+| [[Troubleshooting]] | Frozen or stuttering video, missing menus |
+| [[Reporting Bugs]] | Where to report a bug (GitHub issues) and what to include |
 | [[Credits]] | Who made what |
 
 <img alt="The Nova Display Admin screen (composed from the mod's UI sprites)" src="https://raw.githubusercontent.com/ArtelTroyard/nova-display/main/docs/wiki/images/admin.png" width="760">

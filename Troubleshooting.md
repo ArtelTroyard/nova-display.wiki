@@ -34,8 +34,4 @@ Video plays normally, through the bundled FFmpeg player. Builds from Nova Displa
 faster native decoder for Intel Macs, because the toolchain no longer supports that platform.
 
 ## Reporting a bug
-Open an issue on [this fork](https://github.com/ArtelTroyard/nova-display/issues), not on the
-original project, and include:
-- your loader, Minecraft version and mod version
-- the **client** `logs/latest.log`, and the server log if it involves commands or syncing
-- the video link, if it is about playback
+See [[Reporting Bugs]]: report it on the [GitHub issue tracker](https://github.com/ArtelTroyard/nova-display/issues).

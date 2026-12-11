@@ -6,8 +6,9 @@
 - [[Server Admins]]
 - [[Commands and Permissions]]
 - [[Troubleshooting]]
+- [[Reporting Bugs]]
 - [[Credits]]
 
 [Releases](https://github.com/ArtelTroyard/nova-display/releases) ·
-[Issues](https://github.com/ArtelTroyard/nova-display/issues) ·
+[Report a bug](https://github.com/ArtelTroyard/nova-display/issues) ·
 [Original 1.x wiki](https://github.com/arnodoelinger/dreamdisplays/wiki)
